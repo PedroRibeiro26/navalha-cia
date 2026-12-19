@@ -9,7 +9,7 @@ Landing page responsiva para barbearias, criada como **modelo de demonstração*
 
 ##  Seções da página
 
-- **Cabeçalho fixo** com logo e menu de navegação (Serviços, Galeria, Contato e agendamento)
+- **Cabeçalho fixo** com logo e menu de navegação (Serviços, Galeria e Contato)
 - **Hero** com chamada principal, exemplo de um serviço e botões para agendar cortes e verificar valores da comanda
 - **Comanda** valores dos principais serviços para cabelo e barba com foco em um provavel combo cabelo + barba mais pedido
 - **Galeria** quatro exemplos de ótimos cortes e serviços feitos pela barbearia

@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Oswald:wght@500;700&display=swap');
+
+
+/* AJUSTANDO FONTES E CORES DO HEADER*/
+
+.navbar-brand {
+    font-family: "Oswald", sans-serif;
+}
+
+.spanE {
+    color: #C8963E;
+}
+
+header a {
+    color: #F2E8D5 !important;
+    font-family: "DM Sans", sans-serif;
+}
+
+header a:hover {
+    color: #dfc89e !important;
+}
+
+h4 {
+    color: #F2E8D5 !important;
+}
+
+small {
+    color: #beb197 !important;
+}
+
+
+
+/* FOOTER */
+
+footer {
+    background-color: #14110F !important;
+}
+
+footer a {
+    color: #beb197 !important;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: #756c59 !important;
+}
+
+hr {
+    color: #3A322B !important;
+}

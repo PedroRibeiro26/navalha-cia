@@ -7,8 +7,39 @@
     <link rel="stylesheet" href="style.css">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
 </head>
-<body>
-    <!-- ADICIONAR HEADER -->
+<body style="background-color: #14110F;">
+
+    <!-- HEADER -->
+    <header class="sticky-top">
+            <nav class="container navbar navbar-expand-lg" data-bs-theme="dark">
+
+                <!-- TITULO LOGO -->
+                <a class="navbar-brand fw-bold" href="index.html">
+                        <span>NAVALHA <span class="spanE">&</span> CIA</span>
+                    </a>
+
+                <!-- botão toggle para abrir menu para mobile-->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu-principal" aria-controls="menu-principal" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="menu-principal">
+
+                    <!-- nav lista de opções do header -->
+                            <ul class="navbar-nav mb-2 mb-lg-0 gap-3 ms-auto">
+                            <li class="nav-item">
+                                <a class="nav-link" href="#serviços">Serviços</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#galeria">Galeria</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#contato">Contato</a>
+                            </li>
+                        </ul>
+                </div>
+            </nav>
+    </header>
         <!-- DIV SPAN NAVALHA & CIA -->
         <!-- DIV NAV LINKS -->
 
@@ -19,6 +50,60 @@
       <!-- SECTION AGENDAR -->
 
     <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="row g-5">
+
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <h4>Endereço</h4>
+                    <small>BAIRRO NOME, RUA NOME, Nº 123</small>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <h4>Horários</h4>
+                    <small>Seg a Sex - 00h às 00h <br>
+                    Sábado - 00h às 00h</small>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <h4>Contato</h4>
+                    <small>WhatsApp - 55 51 99999-9999</small>
+                    <br>
+                    <small>Instagram - @seuInstragram</small> 
+                </div>
+
+                <div class="col-12">
+                    <h4>Informações</h4>
+                    <ul class="list-unstyled">
+                        <li>
+                            <a href="#">Política de privacidade</a>
+                        </li>
+
+                        <li>
+                            <a href="#">Termos de uso</a>
+                        </li>
+
+                        <li>
+                            <a href="#">Agendamento e cancelamento</a>
+                        </li>
+
+                        <li>
+                            <a href="#">Política de cookies</a>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <hr>
+
+            <div class="col d-flex flex-column gap-3 text-center">
+                <small>© 2026 <span class="fw-bold" style="color: #F2E8D5;">NAVALHA <span class="spanE">&</span> CIA</span>
+                    <small>Barbearia clássica</small> · CNPJ [00.000.000/0000-00] · Todos os direitos reservados.</small>
+                <small>Seus dados (nome e telefone) são usados apenas para confirmar agendamentos, conforme a LGPD. Para pedir a exclusão, fale conosco pelo WhatsApp.</small>
+            </div>
+        </div>
+    </footer>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.min.js" integrity="sha384-89aa4glufciPv46aKltztWQEmk+Tu9W2RhzXr6VcnUUEub7F8+06RcL2RYLCOHUq" crossorigin="anonymous"></script>
 </body>
