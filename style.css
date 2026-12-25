@@ -1,55 +1,116 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Oswald:wght@500;700&display=swap');
 
+/* VARIÁVEIS DAS CORES */
+:root {
+    --escuro: #14110F;
+    --creme: #F2E8D5;
+    --dourado: #C8963E;
+    --dourado-escuro: #9B8254;
+    --texto-suave: #BDB3A3;
+    --texto-apagado: #BEB197;
+    --linha: #3A322B;
+    --fonte-titulo: "Oswald", sans-serif;
+    --fonte-texto: "DM Sans", sans-serif;
+    --espaco-secao: clamp(2.5rem, 7vw, 5rem);
+}
+
+/* BASE DOS DETALHES */
 body {
-    background-color: #14110F !important;
-}
-
-/* AJUSTANDO FONTES E CORES DO HEADER*/
-
-.navbar-brand {
-    font-family: "Oswald", sans-serif;
-}
-
-.spanE {
-    color: #C8963E;
-}
-
-.spanEe {
-    color: #C8963E;
-    font-family: "DM Sans", sans-serif !important;
-}
-
-header {
-    background-color: #14110F !important;
-}
-
-header a {
-    color: #F2E8D5 !important;
-    font-family: "DM Sans", sans-serif;
-}
-
-header a:hover {
-    color: #dfc89e !important;
-}
-
-h1 {
-    color: #F2E8D5 !important;
-    font-family: "Oswald", sans-serif;
-}
-
-h4 {
-    color: #F2E8D5 !important;
+    background-color: var(--escuro);
 }
 
 small {
-    color: #beb197 !important;
-    font-family: "DM Sans", sans-serif !important;
+    color: var(--texto-apagado);
+    font-family: var(--fonte-texto);
+}
+
+h4 {
+    color: var(--creme);
+}
+
+hr {
+    color: var(--linha);
+}
+
+.navbar-brand,
+.titulo-hero,
+.titulo-secao,
+.combo-titulo,
+.combo-preco,
+.selo-desde {
+    font-family: var(--fonte-titulo);
+}
+
+.destaque {
+    color: var(--dourado);
+}
+
+/* BOTÕES */
+.btn.btn-agendar {
+    background-color: var(--dourado);
+}
+
+.btn.btn-agendar:hover,
+.btn.btn-agendar:active {
+    background-color: var(--dourado);
+    color: #fff;
+}
+
+.btn.btn-precos {
+    background-color: var(--creme);
+    color: #000;
+}
+
+.btn.btn-precos:hover,
+.btn.btn-precos:active {
+    background-color: transparent;
+    color: var(--creme);
+    outline: 1px solid var(--creme);
+}
+
+/* HEADER */
+header {
+    background-color: var(--escuro);
+}
+
+header .navbar {
+    padding-block: 0.75rem;
+}
+
+header .navbar-brand,
+header .nav-link {
+    color: var(--creme);
+    font-family: var(--fonte-texto);
+}
+
+header .navbar-brand {
+    font-family: var(--fonte-titulo);
+}
+
+header .navbar-brand:hover,
+header .navbar-brand:focus,
+header .nav-link:hover,
+header .nav-link:focus {
+    color: #DFC89E;
 }
 
 /* SECTION HERO */
+#agendar {
+    padding-block: clamp(1.5rem, 4vw, 3rem) var(--espaco-secao);
+}
+
+.info-topo {
+    color: var(--dourado);
+    font-family: var(--fonte-texto);
+}
+
+.titulo-hero {
+    color: var(--creme);
+}
+
 .hero {
     position: relative;
-    margin-bottom: 72px; /* espaço para a foto pequena que sai 56px para fora */
+    margin-bottom: 72px; /* espaç para a foto pequena que sai para fora */
 }
 
 .hero-foto-grande {
@@ -58,11 +119,9 @@ small {
     height: auto;
     aspect-ratio: 21 / 9;
     object-fit: cover;
-    border: 2px solid #C8963E;
+    border: 2px solid var(--dourado);
 }
 
-
-/* mantém a foto pequena entre a foto grande e a section dando efeito de sobreposição*/
 .hero-foto-pequena {
     position: absolute;
     right: 32px;
@@ -71,33 +130,32 @@ small {
     height: auto;
     aspect-ratio: 3 / 4;
     object-fit: cover;
-    border: 6px solid #F2E8D5;
+    border: 6px solid var(--creme);
     transform: rotate(4deg);
 }
 
-
-/* efeito de sobreposição também*/
 .selo-desde {
     position: absolute;
     left: 24px;
     bottom: -22px;
     z-index: 1;
-    background: #F2E8D5;
-    color: #14110F;
     padding: 12px 20px;
-    font-family: "Oswald", sans-serif;
+    background: var(--creme);
+    color: var(--escuro);
     font-weight: 700;
     font-size: 18px;
     letter-spacing: 0.1em;
     transform: rotate(-3deg);
 }
 
-/* mantém responsividade para celular: foto pequena e selo menores para não cobrirem a foto grande */
-@media (max-width: 575.98px) {
-    .hero-container {
-        padding: 16px 16px 56px;
-    }
+.hero-texto {
+    max-width: 520px;
+    color: var(--texto-suave);
+    font-size: 1.125rem;
+    line-height: 1.6;
+}
 
+@media (max-width: 575.98px) {
     .hero-foto-pequena {
         width: 110px;
         right: 12px;
@@ -105,63 +163,93 @@ small {
     }
 
     .selo-desde {
-        font-size: 14px;
         padding: 8px 14px;
+        font-size: 14px;
     }
 }
 
-.hero-texto {
-    color: #BDB3A3;
-    font-size: 1.125rem; /* 18px */
-    line-height: 1.6;
-    max-width: 520px;
+/* DIVISÓRIA BARBER */
+.barber-line {
+    height: 1rem;
+    background: repeating-linear-gradient(
+        135deg,
+        #B3261E 0 16px,
+        var(--creme) 16px 32px,
+        #2A5CAA 32px 48px,
+        var(--creme) 48px 64px
+    );
 }
 
-.btn-agendar {
-    background-color: #C8963E !important;
+/* SECTION COMANDA */
+.comanda {
+    padding-block: var(--espaco-secao);
+    background-color: var(--creme);
 }
 
-.btn-agendar:hover {
-    color: #F2E8D5 !important;
+.comanda .row {
+    row-gap: 3rem;
 }
 
-.btn-precos {
-    outline: solid 1px #F2E8D5;
-    color: #F2E8D5 !important;
+#servicos {
+    scroll-margin-top: 56px; /* serve para compensar o espaçamento do header fixo */
 }
 
-.btn-precos:hover {
-    background-color: #F2E8D5 !important;
-    color: #000000 !important;
+.rotulo-secao {
+    color: var(--dourado-escuro);
 }
 
-.btn-precos {
-    --bs-btn-color: #F2E8D5;
-    --bs-btn-bg: transparent;
-    --bs-btn-border-color: #F2E8D5;
-    --bs-btn-hover-color: #14110F;
-    --bs-btn-hover-bg: #F2E8D5;
-    --bs-btn-hover-border-color: #F2E8D5;
-    --bs-btn-active-color: #14110F;
-    --bs-btn-active-bg: #F2E8D5;
-    --bs-btn-active-border-color: #F2E8D5;
+.pontilhado {
+    border-bottom: 2px dotted #000;
+}
+
+.combo {
+    width: 100%;
+    max-width: 360px;
+    padding: 2rem;
+    background-color: var(--escuro);
+    border: 1px solid var(--dourado);
+    transform: rotate(2deg);
+}
+
+.combo-rotulo {
+    color: var(--dourado);
+    letter-spacing: 3px;
+}
+
+.combo-titulo {
+    color: var(--creme);
+}
+
+.combo-preco {
+    margin-bottom: 0.5rem;
+    color: var(--dourado);
+    font-size: 1.75rem;
+    line-height: 1.2;
+}
+
+.combo-texto {
+    color: var(--texto-suave);
 }
 
 /* FOOTER */
-
 footer {
-    background-color: #14110F !important;
+    padding-top: var(--espaco-secao);
+    background-color: var(--escuro);
 }
 
 footer a {
-    color: #beb197 !important;
+    color: var(--texto-apagado);
     text-decoration: none;
 }
 
 footer a:hover {
-    color: #756c59 !important;
+    color: #756C59;
 }
 
-hr {
-    color: #3A322B !important;
+footer hr {
+    margin-block: 2rem;
+}
+
+.marca-rodape {
+    color: var(--creme);
 }
