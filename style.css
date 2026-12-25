@@ -24,6 +24,16 @@ small {
     font-family: var(--fonte-texto);
 }
 
+.instagram-link {
+    color: var(--creme);
+    text-decoration-color: var(--dourado);
+    text-underline-offset: 4px;
+}
+
+.destaque2 {
+    color: var(--creme);
+}
+
 h4 {
     color: var(--creme);
 }
@@ -90,7 +100,8 @@ header .navbar-brand {
 header .navbar-brand:hover,
 header .navbar-brand:focus,
 header .nav-link:hover,
-header .nav-link:focus {
+header .nav-link:focus,
+.instagram-link:hover {
     color: #DFC89E;
 }
 
@@ -229,6 +240,19 @@ header .nav-link:focus {
 
 .combo-texto {
     color: var(--texto-suave);
+}
+
+/* SECTION GALERIA */
+
+#galeria {
+    padding-block: var(--espaco-secao);
+    scroll-margin-top: 56px; /* novamente para compensar o header */
+}
+
+.foto-galeria {
+    aspect-ratio: 3 / 4;
+    height: auto;
+    object-fit: cover;
 }
 
 /* FOOTER */
