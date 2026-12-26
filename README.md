@@ -2,7 +2,7 @@
 
 Landing page responsiva para barbearias, criada como **modelo de demonstração**. O foco é apresentar galerias de cortes, valores dos serviços e levar o visitante para o WhatsApp em um clique.
 
- **Acesse o site:** []()
+ **Acesse o site:** [Navalha & Cia](https://navalha-cia-wine.vercel.app/)
 
 ---
 
@@ -13,6 +13,7 @@ Landing page responsiva para barbearias, criada como **modelo de demonstração*
 - **Hero** com chamada principal, exemplo de um serviço e botões para agendar cortes e verificar valores da comanda
 - **Comanda** valores dos principais serviços para cabelo e barba com foco em um provavel combo cabelo + barba mais pedido
 - **Galeria** quatro exemplos de ótimos cortes e serviços feitos pela barbearia
+- **Final-call** Último botão de agendamento para o usuário clicar no fim da página
 - **Rodapé** com links institucionais e redes sociai, além da localização e contato da barbearia
 
 ##  Integração com WhatsApp
@@ -35,7 +36,7 @@ O layout se adapta a computador, tablet e celular usando o grid e os componentes
 - **Bootstrap 5.3.9**: grid, navbar, botões e utilitários
 - **Git e GitHub**: versionamento flow
 - **Vercel**: deploy da versão final 
-- **Cypress**: Testes de fluxo do usuário
+- **Cypress**: Testes de fluxo do usuário (BRANCH SEPARADA)
 
 ---
 
