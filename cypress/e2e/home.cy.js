@@ -11,7 +11,6 @@ describe('Inicializando o site Navalha & Cia', () => {
 
     it('deve testar direcionamento da logo', () => {
         cy.contains('.nav-link', 'Serviços').click()
-        cy.wait(2000)
         cy.get('.navbar-brand').click()
         cy.url()
         .should('include', 'index.html')
