@@ -30,10 +30,6 @@ small {
     text-underline-offset: 4px;
 }
 
-.destaque2 {
-    color: var(--creme);
-}
-
 h4 {
     color: var(--creme);
 }
@@ -53,6 +49,10 @@ hr {
 
 .destaque {
     color: var(--dourado);
+}
+
+.destaque2 {
+    color: var(--creme);
 }
 
 /* BOTÕES */
@@ -106,7 +106,7 @@ header .nav-link:focus,
 }
 
 /* SECTION HERO */
-#agendar {
+#inicio {
     padding-block: clamp(1.5rem, 4vw, 3rem) var(--espaco-secao);
 }
 
@@ -253,6 +253,22 @@ header .nav-link:focus,
     aspect-ratio: 3 / 4;
     height: auto;
     object-fit: cover;
+}
+
+/* SECTION AGENDAR FINAL CALL*/
+
+#final-call {
+    background-color: var(--dourado);
+}
+
+.btn-agendar-rev {
+    background-color: var(--escuro);
+    color: var(--creme);
+}
+
+.btn-agendar-rev:hover,
+.btn-agendar-rev:active {
+    background-color: var(--creme);
 }
 
 /* FOOTER */
