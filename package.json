@@ -1,0 +1,27 @@
+{
+  "name": "navalha-cia",
+  "version": "1.0.0",
+  "description": "Landing page responsiva para barbearias, criada como **modelo de demonstração**. O foco é apresentar galerias de cortes, valores dos serviços e levar o visitante para o WhatsApp em um clique.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PedroRibeiro26/navalha-cia.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/PedroRibeiro26/navalha-cia/issues"
+  },
+  "homepage": "https://github.com/PedroRibeiro26/navalha-cia#readme",
+  "devDependencies": {
+    "cypress": "^16.7.0"
+  },
+  "allowScripts": {
+    "cypress@16.7.0": true
+  }
+}
